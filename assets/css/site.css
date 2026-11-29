@@ -105,13 +105,11 @@ p{margin:0 0 1em}
 
 /* Hero: echte Bildfolge, Text links auf ruhigem Himmel */
 .hero{position:relative;background:var(--paper)}
-.hero-pin{position:relative;height:calc(100vh - 80px);height:calc(100svh - 80px);min-height:560px;display:flex;align-items:center;overflow:hidden}
-.hero-media{position:absolute;top:0;bottom:0;right:0;left:max(40%,calc((100% - var(--wrap)) / 2 + var(--pad) + 560px));background:var(--sky,#dde1e7)}
+.hero-pin{position:relative;height:calc(100vh - 116px);height:calc(100svh - 116px);min-height:560px;max-height:960px;display:flex;align-items:center;overflow:hidden}
+.hero-media{position:absolute;top:0;bottom:0;right:0;left:max(40%,calc((100% - var(--wrap)) / 2 + var(--pad) + 560px));background:var(--paper)}
 .hero-media picture{display:contents}
-.hero-poster,.hero-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:90% 100%;display:block}
-.hero-cv{opacity:0;transition:opacity .3s}
-.hero-media.is-live .hero-cv{opacity:1}
-.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,rgba(244,244,241,0) 9%);pointer-events:none}
+.hero-poster,.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 85%;display:block;background:var(--paper);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
 .hero-grid{position:relative;z-index:1;width:100%}
 .hero-copy{max-width:min(520px,37%);container-type:inline-size}
 .hero-copy h1{margin-bottom:24px}
@@ -396,9 +394,8 @@ address{font-style:normal}
 /* Responsive */
 @media (max-width:760px){
   .hero-pin{height:auto;min-height:0;display:block}
-  .hero-media{position:relative;inset:auto;left:auto;aspect-ratio:1000/698}
-  .hero-poster,.hero-cv{object-position:center}
-  .hero-media::after{background:linear-gradient(0deg,var(--paper) 0%,rgba(244,244,241,0) 22%)}
+  .hero-media{position:relative;inset:auto;left:auto;aspect-ratio:4/3}
+  .hero-poster,.hero-vid{object-position:center}
   .hero-copy{max-width:none;padding:14px 0 28px}
   .h1-main{font-size:min(44px,11.5cqi)}
   .hero-cap{font-size:17px;margin-bottom:20px;min-height:3em}
