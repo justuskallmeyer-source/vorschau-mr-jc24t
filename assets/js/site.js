@@ -85,6 +85,9 @@
   if (form) {
     var params = new URLSearchParams(location.search);
     if (params.get("produkt") && form.produkt) form.produkt.value = params.get("produkt");
+    if (params.get("art") && form.containerart) {   // von der Produktseite: Containerart vorwählen
+      $$("option", form.containerart).forEach(function (o) { if (o.getAttribute("data-slug") === params.get("art")) form.containerart.value = o.value; });
+    }
     if (params.get("betreff") && form.betreff) {
       $$("option", form.betreff).forEach(function (o) { if (o.value === params.get("betreff")) form.betreff.value = o.value; });
     }

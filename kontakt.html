@@ -82,10 +82,11 @@
         <legend>Ihr Vorhaben</legend>
         <p class="form-hint">Sie möchten einen Container mieten? Dafür gibt es die <a href="mieten.html">Mietanfrage</a>.</p>
         <div class="row2">
-          <label class="fld"><span>Produkt oder Kategorie</span><input name="produkt" list="kat" placeholder="z. B. 20′ Bürocontainer"><datalist id="kat"><option>Büro- &amp; Mannschaftscontainer</option><option>Sanitärcontainer</option><option>Lagercontainer</option><option>Seecontainer</option><option>Wohncontainer</option><option>Modulare Containeranlagen</option><option>Treppentürme &amp; Terrassen</option><option>Neu &amp; gebraucht ab Lager</option></datalist></label>
+          <label class="fld"><span>Containerart</span><select name="containerart"><option value="">Bitte wählen</option><option value="Büro- &amp; Mannschaftscontainer" data-slug="buero-mannschaftscontainer">Büro- &amp; Mannschaftscontainer</option><option value="Sanitärcontainer" data-slug="sanitaercontainer">Sanitärcontainer</option><option value="Lagercontainer" data-slug="lagercontainer">Lagercontainer</option><option value="Seecontainer" data-slug="seecontainer">Seecontainer</option><option value="Wohncontainer" data-slug="wohncontainer">Wohncontainer</option><option value="Modulare Containeranlagen" data-slug="modulare-anlagen">Modulare Containeranlagen</option><option value="Treppentürme &amp; Terrassen" data-slug="zubehoer">Treppentürme &amp; Terrassen</option><option value="Neu &amp; gebraucht ab Lager" data-slug="sale">Neu &amp; gebraucht ab Lager</option><option>Noch unklar, bitte beraten</option></select></label>
           <label class="fld"><span>Betreff</span>
             <select name="betreff"><option>Angebot anfragen</option><option>Anlagenplanung</option><option>Rückkauf</option><option>Wartung &amp; Reparatur</option><option>Allgemeine Anfrage</option></select></label>
         </div>
+        <label class="fld"><span>Produkt (optional)</span><input name="produkt" placeholder="z. B. 20′ Bürocontainer mit WC"></label>
         <div class="row2">
           <label class="fld"><span>Einsatzort (PLZ, Ort)</span><input name="ort" autocomplete="postal-code"></label>
           <label class="fld"><span>Gewünschter Termin</span><input name="termin" placeholder="z. B. ab März"></label>
@@ -170,7 +171,7 @@
     </div>
   </div>
 </footer>
-<script src="assets/js/site.js?v=9be57d5b" defer></script>
+<script src="assets/js/site.js?v=ed08d311" defer></script>
 
 </body>
 </html>
